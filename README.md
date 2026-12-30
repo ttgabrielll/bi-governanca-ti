@@ -119,4 +119,4 @@ scripts/    gerador dos dados fictícios
 
 ## Autor
 
-**Gabriel Ferraz** · [LinkedIn](https://www.linkedin.com/in/gabriel-henrique-duarte-ferraz-399b19423) · [GitHub](https://github.com/ttgabrielll)
+**Gabriel Ferraz** · [LinkedIn](https://www.linkedin.com/in/gabriel-ferraz-ti) · [GitHub](https://github.com/ttgabrielll)
