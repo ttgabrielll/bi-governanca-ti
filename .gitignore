@@ -1,0 +1,4 @@
+**/.pbi/
+*.pbix
+~$*
+__pycache__/

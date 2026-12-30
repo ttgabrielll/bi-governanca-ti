@@ -1,0 +1,39 @@
+<svg width="1280" height="755" viewBox="0 0 1280 755" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<rect width="1280" height="755" fill="url(#paint0_linear_8209_30)"/>
+<g filter="url(#filter0_d_8209_30)">
+<path d="M21 126.154V65C21 56.1634 28.1634 49 37 49H1238C1246.84 49 1254 56.1634 1254 65V710C1254 718.837 1246.84 726 1238 726H37C28.1634 726 21 718.837 21 710V353.946V307.389V234.377V166.026V126.154Z" fill="#DBDBDB"/>
+</g>
+<g filter="url(#filter1_d_8209_30)">
+<path d="M21 65C21 56.1634 28.1634 49 37 49H1238C1246.84 49 1254 56.1634 1254 65V86.8471V92.4128V137C1254 145.837 1246.84 153 1238 153H37C28.1634 153 21 145.837 21 137V65Z" fill="#123A63"/>
+</g>
+<text x="96" y="98" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="white">BI</text><text x="96" y="121" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="white">GOVERNANÇA DE TI</text>
+<defs>
+<filter id="filter0_d_8209_30" x="5" y="37" width="1265" height="709" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="8"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_8209_30"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_8209_30" result="shape"/>
+</filter>
+<filter id="filter1_d_8209_30" x="17" y="49" width="1241" height="112" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_8209_30"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_8209_30" result="shape"/>
+</filter>
+
+<linearGradient id="paint0_linear_8209_30" x1="2.49998" y1="5.76739" x2="1216.55" y2="675.154" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="0.5" stop-color="#8FB3D9"/>
+<stop offset="0.9" stop-color="#123A63" stop-opacity="0.933333"/>
+</linearGradient>
+
+</defs>
+</svg>
